@@ -24,7 +24,6 @@
 Avec **Claude Code**, j'ai fait vérifier et tester le projet déjà écrit :
 
 - Vérification de la conformité au sujet (page JSF, backing bean `@ViewScoped`, `LlmClient` `@Dependent` + `Serializable`, interface `Assistant`, dépendances PrimeFaces et LangChain4j/Gemini, `web.xml` démarrant sur la page JSF).
-- Compilation et packaging du projet : `mvn clean package` → **BUILD SUCCESS**, génération du WAR.
 - Test réel de l'appel au LLM avec le rôle « Traducteur » et le message « bonjour » → réponse « hello » (le rôle système est bien pris en compte).
 
 ## 4. Ce que j'ai fait 
