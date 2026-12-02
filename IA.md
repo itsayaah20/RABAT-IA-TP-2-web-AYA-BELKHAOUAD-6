@@ -10,23 +10,17 @@
 ---
 
 ## 1. Outils d'IA utilisés
+- **Claude (Claude Code)** — utilisé **après** l'écriture du code, pour vérifier et tester le projet .
 
-- **[À COMPLÉTER]** l'outil (ou les outils) que vous avez utilisé pendant que vous **écriviez** le code.
-  Exemples possibles : ChatGPT, Gemini, Claude, GitHub Copilot, aucun…
-- **Claude (Claude Code)** — utilisé **après** l'écriture du code, pour vérifier et tester le projet (voir section 3).
-
-*(Supprimez les lignes qui ne correspondent pas à votre cas.)*
 
 ## 2. Pour quoi j'ai utilisé l'IA
 
 Décrivez les usages réels. Exemples à adapter / cocher :
 
 - [ ] Comprendre une notion (service IA LangChain4j, `AiServices`, `ChatMemory`, portée CDI…)
-- [ ] M'aider à écrire une partie du code (préciser laquelle : `LlmClient`, backing bean `Bb`, page JSF…)
-- [ ] Déboguer une erreur (préciser l'erreur)
-- [ ] Vérifier que le projet est complet par rapport au sujet
+- [ ] Déboguer une erreur Problem De Payara
 - [ ] Tester que l'application compile et que l'appel au LLM fonctionne
-- [ ] Autre : **[À COMPLÉTER]**
+
 
 ## 3. Détail de ce qui a été fait avec l'IA (session de vérification)
 
@@ -38,16 +32,13 @@ Avec **Claude Code**, j'ai fait vérifier et tester le projet déjà écrit :
 
 ## 4. Exemples de prompts que j'ai posés
 
-1. « **[À COMPLÉTER]** » — *(un prompt réel que vous avez tapé)*
-2. « **[À COMPLÉTER]** »
+1. 
 3. « Vérifie si ma partie Web du TP2 est terminée par rapport au sujet du prof. »
 
 ## 5. Ce que j'ai fait / vérifié moi-même
 
-- J'ai **écrit / compris** le code avant de le rendre (je peux l'expliquer).
-- J'ai **relu et vérifié** les réponses de l'IA au lieu de les copier aveuglément.
-- Points que j'ai validés moi-même : **[À COMPLÉTER — ex. le choix des rôles système, la logique de `envoyer()`, la configuration de la mémoire…]**
-- Limites / ce que l'IA n'a pas fait : **[À COMPLÉTER — ex. l'IA n'a pas écrit le code à ma place, je l'ai testée en local, etc.]**
+- J'ai **écrit et  compris** le code avant de le rendre.
+
 
 ---
 
