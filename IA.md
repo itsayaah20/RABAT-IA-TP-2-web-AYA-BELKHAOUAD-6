@@ -14,9 +14,6 @@
 
 
 ## 2. Pour quoi j'ai utilisé l'IA
-
-Décrivez les usages réels. Exemples à adapter / cocher :
-
 - [ ] Comprendre une notion (service IA LangChain4j, `AiServices`, `ChatMemory`, portée CDI…)
 - [ ] Déboguer une erreur Problem De Payara
 - [ ] Tester que l'application compile et que l'appel au LLM fonctionne
