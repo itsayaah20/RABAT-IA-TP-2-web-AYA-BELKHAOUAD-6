@@ -27,12 +27,7 @@ Avec **Claude Code**, j'ai fait vérifier et tester le projet déjà écrit :
 - Compilation et packaging du projet : `mvn clean package` → **BUILD SUCCESS**, génération du WAR.
 - Test réel de l'appel au LLM avec le rôle « Traducteur » et le message « bonjour » → réponse « hello » (le rôle système est bien pris en compte).
 
-## 4. Exemples de prompts que j'ai posés
-
-1. 
-3. « Vérifie si ma partie Web du TP2 est terminée par rapport au sujet du prof. »
-
-## 5. Ce que j'ai fait / vérifié moi-même
+## 4. Ce que j'ai fait 
 
 - J'ai **écrit et  compris** le code avant de le rendre.
 
