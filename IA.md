@@ -1,36 +1,30 @@
-# Utilisation de l'IA — TP 2 LangChain4j (partie Web)
+# Utilisation de l'IA
 
-**Étudiante :** Aya Belkhaouad
-**TP :** TP 2 – LangChain4j, application Web (chat avec Gemini)
-**Dépôt GitHub :** https://github.com/itsayaah20/RABAT-IA-TP-2-web-AYA-BELKHAOUAD-6
+## 1. Erreur "Cannot resolve symbol 'dev'" dans IntelliJ (TP2 Web)
 
-> Ce fichier déclare comment j'ai utilisé des outils d'IA pour réaliser ce TP, conformément aux consignes du cours.
-> **À relire et à compléter honnêtement avant de le committer** : adaptez chaque section à ce que vous avez réellement fait.
+**Problème rencontré :** IntelliJ ne reconnaissait aucune classe LangChain4j
+(ChatModel, AiServices...) alors que le projet était écrit.
 
----
+**Raison de l'utilisation de l'IA :** Je ne comprenais pas pourquoi les dépendances
+n'étaient pas prises en compte alors que mon pom.xml les contenait.
 
-## 1. Outils d'IA utilisés
-- **Claude (Claude Code)** — utilisé **après** l'écriture du code, pour vérifier et tester le projet .
+**Prompt utilisé :** (copie ici ton message exact : l'erreur collée)
 
+**Réponse de l'IA :** Les deux dépendances étaient dans <dependencyManagement>
+au lieu de <dependencies>. Cette section ne déclare que des versions.
 
-## 2. Pour quoi j'ai utilisé l'IA
-- [ ] Comprendre une notion (service IA LangChain4j, `AiServices`, `ChatMemory`, portée CDI…)
-- [ ] Déboguer une erreur Problem De Payara
-- [ ] Tester que l'application compile et que l'appel au LLM fonctionne
+**Ce que j'ai appris :** (à écrire avec tes mots : la différence entre
+dependencyManagement et dependencies)
 
+## 2. Payara qui ne démarre pas (TP3)
 
-## 3. Détail de ce qui a été fait avec l'IA (session de vérification)
+**Problème rencontré :** start-domain restait bloqué 600 secondes.
 
-Avec **Claude Code**, j'ai fait vérifier et tester le projet déjà écrit :
+**Raison de l'utilisation de l'IA :** ...
 
-- Vérification de la conformité au sujet (page JSF, backing bean `@ViewScoped`, `LlmClient` `@Dependent` + `Serializable`, interface `Assistant`, dépendances PrimeFaces et LangChain4j/Gemini, `web.xml` démarrant sur la page JSF).
-- Test réel de l'appel au LLM avec le rôle « Traducteur » et le message « bonjour » → réponse « hello » (le rôle système est bien pris en compte).
+**Prompt utilisé :** ...
 
-## 4. Ce que j'ai fait 
+**Réponse de l'IA :** Un ancien processus Payara occupait les ports 8080 et 4848 ;
+on l'a trouvé avec netstat et fermé.
 
-- J'ai **écrit et  compris** le code avant de le rendre.
-
-
----
-
-*Déclaration faite dans un but de transparence sur l'usage de l'IA dans ce travail.*
+**Ce que j'ai appris :** (avec tes mots)
